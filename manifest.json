@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "org.bshlomecha.otzaria-hagdarot",
+  "name": "השמועה ממקורה",
+  "version": "0.11.43",
+  "description": "קטלוג ההגדרות לספרי אוצריא. ללחצן «על הספר הזה» בקורא — להפעיל «הוספת רכיבים לתוכנה». קרדיטים — בתוך התוסף.",
+  "author": "Bshlomecha",
+  "entrypoint": "index.html",
+  "icon": "icon/icon.png",
+  "minAppVersion": "0.9.97",
+  "sdkVersion": "1.x",
+  "stability": "beta",
+  "permissions": [
+    "library.books.read",
+    "reader.open",
+    "reader.toolbar",
+    "app.startup_contributions"
+  ],
+  "network": {
+    "enabled": false,
+    "allowlist": []
+  },
+  "contributes": {
+    "toolTab": {
+      "title": "השמועה ממקורה",
+      "order": 400,
+      "allowOrderBeforeBuiltIns": false,
+      "defaultPinned": true,
+      "iconName": "book_open_large_24_regular"
+    },
+    "publishedDataTypes": [],
+    "startup": {
+      "toolbarItems": [
+        {
+          "id": "on-this-book",
+          "title": "השמועה ממקורה — על הספר הזה",
+          "icon": "book_information_24_regular",
+          "contexts": [
+            "reader-text",
+            "reader-pdf"
+          ],
+          "openPlugin": true
+        }
+      ]
+    }
+  }
+}
